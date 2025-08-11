@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Environment variables - DO NOT PUSH TO GITHUB
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Optional - MacOS folder
+.DS_Store
