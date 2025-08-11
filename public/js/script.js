@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   // --- Global Configuration & State ---
 //   const apiUrl = "http://localhost:3000"; 
-  const apiUrl = "https://vkitchen-xriz.onrender.com"; 
+  const apiUrl = "https://virtual-kitchen-liwd.onrender.com"; 
   const token = localStorage.getItem("token");
 
   // --- Helper Functions ---
